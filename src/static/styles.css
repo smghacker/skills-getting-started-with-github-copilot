@@ -83,19 +83,67 @@ section h3 {
 }
 
 .participants-list {
-  margin: 6px 0 0 20px;
+  margin: 6px 0 0;
+  padding: 0;
   color: #4b5563;
-  list-style: disc;
+  list-style: none;
 }
 
 .participants-list li {
-  padding: 3px 0 3px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 5px 0;
+  border-bottom: 1px solid #e8ebef;
+}
+
+.participants-list li:last-child {
+  border-bottom: 0;
+}
+
+.participant-name {
   overflow-wrap: anywhere;
 }
 
 .participants-empty {
+  display: block;
+  border-bottom: 0 !important;
   color: #737b86;
   font-style: italic;
+}
+
+.participant-remove {
+  display: inline-flex;
+  flex: 0 0 30px;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #a33a3a;
+}
+
+.participant-remove svg {
+  width: 16px;
+  height: 16px;
+}
+
+.participant-remove:hover {
+  background: #fce8e8;
+  color: #7f1d1d;
+}
+
+.participant-remove:focus-visible {
+  outline: 2px solid #a33a3a;
+  outline-offset: 2px;
+}
+
+.participant-remove:disabled {
+  cursor: wait;
+  opacity: 0.55;
 }
 
 .form-group {
